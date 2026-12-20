@@ -24,7 +24,7 @@ const APP_CONFIG = {
 // === MPK_DATA_START ===
 const MPK_DATA = {
   "gtfsVersion": "20261216_20261221",
-  "gtfsSyncedAt": "2026-12-19",
+  "gtfsSyncedAt": "2026-12-20",
   "lines": {
     "215": {
       "number": "215",
@@ -1152,18 +1152,14 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:48"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_nad_wilga_915": {
           "to_krakow": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "02:13"
-            ]
+            "sunday": []
           },
           "to_suburb": {
             "weekdays": [],
@@ -1175,9 +1171,7 @@ const MPK_DATA = {
           "to_krakow": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "02:12"
-            ]
+            "sunday": []
           },
           "to_suburb": {
             "weekdays": [],
@@ -1194,9 +1188,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:53"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_bonifraterska_915": {
@@ -1208,9 +1200,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:51"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_kowaleca_915": {
@@ -1222,9 +1212,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:50"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_pileckiego_915": {
@@ -1236,9 +1224,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:49"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_wrzosowa_915": {
@@ -1250,9 +1236,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:47"
-            ]
+            "sunday": []
           }
         },
         "wrzasowice_spacerowa_915": {
@@ -1264,9 +1248,7 @@ const MPK_DATA = {
           "to_suburb": {
             "weekdays": [],
             "saturday": [],
-            "sunday": [
-              "01:45"
-            ]
+            "sunday": []
           }
         }
       }

@@ -23,8 +23,8 @@ const APP_CONFIG = {
 // ==========================================
 // === MPK_DATA_START ===
 const MPK_DATA = {
-  "gtfsVersion": "20261223_20261225",
-  "gtfsSyncedAt": "2026-12-25",
+  "gtfsVersion": "20261225_20261226",
+  "gtfsSyncedAt": "2026-12-26",
   "lines": {
     "215": {
       "number": "215",

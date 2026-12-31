@@ -23,8 +23,8 @@ const APP_CONFIG = {
 // ==========================================
 // === MPK_DATA_START ===
 const MPK_DATA = {
-  "gtfsVersion": "20261227_20261231",
-  "gtfsSyncedAt": "2026-12-30",
+  "gtfsVersion": "20261231_20270101",
+  "gtfsSyncedAt": "2026-12-31",
   "lines": {
     "215": {
       "number": "215",
@@ -1151,7 +1151,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:48"
+            ],
             "sunday": [
               "01:48"
             ]
@@ -1160,7 +1162,9 @@ const MPK_DATA = {
         "wrzasowice_nad_wilga_915": {
           "to_krakow": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "02:13"
+            ],
             "sunday": [
               "02:13"
             ]
@@ -1174,7 +1178,9 @@ const MPK_DATA = {
         "wrzasowice_pod_skala_915": {
           "to_krakow": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "02:12"
+            ],
             "sunday": [
               "02:12"
             ]
@@ -1193,7 +1199,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:53"
+            ],
             "sunday": [
               "01:53"
             ]
@@ -1207,7 +1215,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:51"
+            ],
             "sunday": [
               "01:51"
             ]
@@ -1221,7 +1231,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:50"
+            ],
             "sunday": [
               "01:50"
             ]
@@ -1235,7 +1247,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:49"
+            ],
             "sunday": [
               "01:49"
             ]
@@ -1249,7 +1263,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:47"
+            ],
             "sunday": [
               "01:47"
             ]
@@ -1263,7 +1279,9 @@ const MPK_DATA = {
           },
           "to_suburb": {
             "weekdays": [],
-            "saturday": [],
+            "saturday": [
+              "01:45"
+            ],
             "sunday": [
               "01:45"
             ]
